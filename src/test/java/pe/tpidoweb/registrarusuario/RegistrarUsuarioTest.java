@@ -1,4 +1,4 @@
-package pe.tpidoweb.pedido.registrar;
+package pe.tpidoweb.registrarusuario;
 
 import org.junit.platform.suite.api.ConfigurationParameter;
 import org.junit.platform.suite.api.IncludeEngines;
@@ -9,15 +9,13 @@ import io.cucumber.junit.platform.engine.Constants;
 
 @Suite
 @IncludeEngines("cucumber")
-@SelectClasspathResource("features/pedido/registrar")
+@SelectClasspathResource("features/usuario/registrar")
 @ConfigurationParameter(
 		key = Constants.GLUE_PROPERTY_NAME,
-		value = "pe.tpidoweb.pedido.registrar")
+		value = "pe.tpidoweb.registrarusuario")
 @ConfigurationParameter(
 		key = Constants.PLUGIN_PROPERTY_NAME,
 		value = "io.cucumber.core.plugin.SerenityReporterParallel,pretty")
-public class B_RegistrarPedidoTest {
-	
-	
+public class RegistrarUsuarioTest {
 
 }

@@ -13,15 +13,15 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import net.serenitybdd.annotations.Managed;
+import pe.tpidoweb.driver.VisorDriver;
+import pe.tpidoweb.driver.VisorDriver.Navegador;
 import pe.tpidoweb.menu.MenuPrincipal;
 import pe.tpidoweb.pagina.login.PaginaLogin;
 import pe.tpidoweb.pagina.pedido.PaginaRegistrarPedido;
-import pe.tpidoweb.driver.VisorDriver;
-import pe.tpidoweb.driver.VisorDriver.Navegador;
 
 public class RegistrarPedidoStep {
 
-	
+	@Managed
 	WebDriver driver;
 	PaginaLogin paginaLogin;
 	PaginaRegistrarPedido paginaRegistrarPedido;
@@ -30,7 +30,7 @@ public class RegistrarPedidoStep {
 	@Before
 	public void configurarDriver() {
 	
-		driver = VisorDriver.getDriver(Navegador.CHROME);
+		
 		paginaLogin = new PaginaLogin(driver);
 		paginaRegistrarPedido = new PaginaRegistrarPedido(driver);
 		paginaMenuPrincipal = new MenuPrincipal(driver);

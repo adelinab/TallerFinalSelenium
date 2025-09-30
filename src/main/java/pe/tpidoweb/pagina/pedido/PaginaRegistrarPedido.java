@@ -24,8 +24,6 @@ public class PaginaRegistrarPedido extends PaginaBase{
 	WebElement cboProductoLista;
 		
 
-	
-	//@FindBy(xpath = "//span[@id='spCantidad']/input")
 	@FindBy(id = "spCantidad_input")
 	WebElement cantidadInput;
 	
