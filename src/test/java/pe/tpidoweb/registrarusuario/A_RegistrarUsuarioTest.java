@@ -16,6 +16,6 @@ import io.cucumber.junit.platform.engine.Constants;
 @ConfigurationParameter(
 		key = Constants.PLUGIN_PROPERTY_NAME,
 		value = "io.cucumber.core.plugin.SerenityReporterParallel,pretty")
-public class RegistrarUsuarioTest {
+public class A_RegistrarUsuarioTest {
 
 }

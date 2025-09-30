@@ -13,8 +13,8 @@ Feature: Gestión usuario
 		
 	Examples:
 		| nombre | apellido | correo | clave | mensajeRespuesta |
-		|"Vane"|"Suarez"| "vsuarez@gmail.com" | "vsuarez123" | "Se guardó de manera correcta el Cliente"|
-		|"Maura"|"Chavez"| "vsuarez@gmail.com" | "mchavez123" | "Ya existe un Cliente con el mismo correo"|
-		|"Raysa"|"Canales"| "rcanales@gmail.com" | "rcanales123" | "Se guardó de manera correcta el Cliente"|
-		|"Pedro"|"Lopez"| "plopez@gmai" | "plopez123" | "Formato de correo no valido"|
-		|"Martin"|"Lulo"| "mlulo@gmail.com" | "mlulo123" | "Se guardó de manera correcta el Cliente"|
+		|"Cristy"|"Loaysa"| "cloaysa@gmail.com" | "clave123" | "Se guardó de manera correcta el Cliente"|
+		|"Maura"|"Chavez"| "mc@gmail.com" | "clave456" | "Ya existe un Cliente con el mismo correo"|
+		|"Mayra"|"Polo"| "mpolo@gmail.com" | "clave768" | "Se guardó de manera correcta el Cliente"|
+		|"Pedro"|"Lopez"| "pl@gma" | "clave0123" | "Formato de correo no valido"|
+		|"Martin"|"Luyo"| "mluyo@gmail.com" | "clave0123" | "Se guardó de manera correcta el Cliente"|

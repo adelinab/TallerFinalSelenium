@@ -16,5 +16,7 @@ Feature: Gestión pedido
 		
 	Examples:
 		| usuario | clave | producto1 | cantidadsolicitar1 | producto2 | cantidadsolicitar2 | mensajeEsperado |
-		|"vsuarez@gmail.com"|"vsuarez123"| "INCA COLA" | 2 | "PRINCESA"| 3 | "Se guardó de manera correcta el Pedido con ID" | 
+		|"cperez@gmail.com"|"clave123"| "INCA COLA" | 2 | "PRINCESA"| 3 | "Se guardó de manera correcta el Pedido con ID" | 
+		|"mc@gmail.com"|"clave456"| "SUBLIME" | 1 | "LIMON ARCOR"| 2 | "Se guardó de manera correcta el Pedido con ID" | 
+		|"rc@gmail.com"|"clave768"| "FRESA AMBROSOLI" | 3 | "COCA COLA"| 5 | "Se guardó de manera correcta el Pedido con ID" | 
 		

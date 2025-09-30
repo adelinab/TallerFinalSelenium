@@ -1,7 +1,10 @@
 package pe.tpidoweb.pedido.registrar;
 
+import java.util.Map;
+
 import org.assertj.core.api.Assertions;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
@@ -13,10 +16,12 @@ import net.serenitybdd.annotations.Managed;
 import pe.tpidoweb.menu.MenuPrincipal;
 import pe.tpidoweb.pagina.login.PaginaLogin;
 import pe.tpidoweb.pagina.pedido.PaginaRegistrarPedido;
+import pe.tpidoweb.driver.VisorDriver;
+import pe.tpidoweb.driver.VisorDriver.Navegador;
 
 public class RegistrarPedidoStep {
 
-	@Managed
+	
 	WebDriver driver;
 	PaginaLogin paginaLogin;
 	PaginaRegistrarPedido paginaRegistrarPedido;
@@ -24,6 +29,8 @@ public class RegistrarPedidoStep {
 	
 	@Before
 	public void configurarDriver() {
+	
+		driver = VisorDriver.getDriver(Navegador.CHROME);
 		paginaLogin = new PaginaLogin(driver);
 		paginaRegistrarPedido = new PaginaRegistrarPedido(driver);
 		paginaMenuPrincipal = new MenuPrincipal(driver);
@@ -56,9 +63,9 @@ public class RegistrarPedidoStep {
 		paginaRegistrarPedido.seleccionarProducto(producto);
 	}
 	
-	@And("selecciono la cantidad a solicitar {string}")
-	public void seleccionarCantidad(int cantidad) {
-		paginaRegistrarPedido.seleccionarCantidad(cantidad);
+	@And("selecciono la cantidad a solicitar {int}")
+	public void seleccionarMasCantidad(int cantidad) {
+		paginaRegistrarPedido.seleccionarMasCantidad(cantidad);
 	}
 	
 	@And("hago click en el botón más")
@@ -66,10 +73,16 @@ public class RegistrarPedidoStep {
 		paginaRegistrarPedido.clickBotonMas();
 	}
 	
+	
+	@And("hago click en el botón guardar")
+	public void clickBotonGuardar() {
+		paginaRegistrarPedido.clickBotonGuardar();
+	}
+	
 	@Then("el aplicativo muestra el mensaje {string}")
 	public void verificarRegistro(String mensaje) {
 		Assertions
 			.assertThat(paginaRegistrarPedido.getMensaje())
-			.isEqualTo(mensaje);
+			.contains(mensaje);
 	}
 }

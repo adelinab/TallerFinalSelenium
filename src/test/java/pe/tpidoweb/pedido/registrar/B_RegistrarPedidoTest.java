@@ -9,14 +9,14 @@ import io.cucumber.junit.platform.engine.Constants;
 
 @Suite
 @IncludeEngines("cucumber")
-@SelectClasspathResource("features/producto/registrar")
+@SelectClasspathResource("features/pedido/registrar")
 @ConfigurationParameter(
 		key = Constants.GLUE_PROPERTY_NAME,
 		value = "pe.tpidoweb.pedido.registrar")
 @ConfigurationParameter(
 		key = Constants.PLUGIN_PROPERTY_NAME,
 		value = "io.cucumber.core.plugin.SerenityReporterParallel,pretty")
-public class RegistrarPedidoTest {
+public class B_RegistrarPedidoTest {
 	
 	
 

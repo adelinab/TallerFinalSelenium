@@ -26,6 +26,8 @@ public class PaginaBase {
 		elemento.sendKeys(texto);
 	}
 	
+	
+	
 	protected void seleccionar(WebElement elemento, String texto) {
 		Select combo = new Select(elemento);
 		combo.selectByVisibleText(texto.toUpperCase());
